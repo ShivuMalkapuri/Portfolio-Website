@@ -1,7 +1,6 @@
 # 🚀 Shivanand Malkapuri - Personal Portfolio Website
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-brightgreen?style=for-the-badge&logo=github)](https://github.com/ShivuMalkapuri)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 [![Developer](https://img.shields.io/badge/Developer-Shivanand_Malkapuri-indigo?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shivanand-malkapuri/)
 
 Welcome to the official source code for my personal portfolio website! This project showcases my experience as a **Software Engineer, Frontend Developer, and Full Stack Developer**, highlighting my technical skills, industrial internship experience, featured projects, and contact details.
@@ -62,16 +61,6 @@ Portfolio-Website/
 
 2. **Open in Browser**:
    - Double-click `index.html` to open it in your default web browser, or use VS Code's **Live Server** extension.
-
-3. **Or run via a local static server**:
-   ```bash
-   # Python
-   python -m http.server 8000
-   
-   # Node.js
-   npx serve .
-   ```
-   Navigate to `http://localhost:8000` in your web browser.
 
 ---
 
