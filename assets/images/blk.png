@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+        <defs>
+            <linearGradient id="blkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0f172a"/>
+                <stop offset="100%" stop-color="#1e1b4b"/>
+            </linearGradient>
+        </defs>
+        <rect width="600" height="400" fill="url(#blkGrad)"/>
+        <circle cx="300" cy="180" r="70" fill="none" stroke="#06b6d4" stroke-width="4" stroke-dasharray="8,8"/>
+        <rect x="270" y="155" width="60" height="50" rx="8" fill="#06b6d4" opacity="0.8"/>
+        <path d="M 285 155 Q 285 135 300 135 Q 315 135 315 155" fill="none" stroke="#06b6d4" stroke-width="5"/>
+        <text x="300" y="300" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f8fafc" text-anchor="middle">Blockchain Document Control</text>
+    </svg>
